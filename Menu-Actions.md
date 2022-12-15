@@ -44,6 +44,19 @@ Copy selected tile to 'Favorites' tileset for easy access.
 
 ![favorites_gif](https://user-images.githubusercontent.com/30750303/204942932-95a60534-a871-48fd-8b77-e38d1ede9c21.gif)
 
+### Add New CDDA Layer (`om_terrain`) to map
+
+#### Map > Add new om_terrain to map
+
+Adds new Group Layer to current map with all cdda layers inside.
+
+### Toggle Export Symbols
+
+#### Map > Pretty symbols for map export
+
+Toggles priority of unicode symbols that are difficult to input on a keyboard for map exports.
+
+
 ### Change Project Path
 
 #### File > Change Project Path
