@@ -1,4 +1,4 @@
-## Menu Actions
+## File
 
 ### Import CDDA Tileset
 
@@ -39,6 +39,20 @@ Export the current map as a json for CDDA.
 
 </details>
 
+### Change Project Path
+
+#### File > Change Project Path
+
+Change path to project as seen by CDDA extension (project path is not yet accessible to API)
+
+### Change Path to CDDA
+
+#### File > Change Path to CDDA
+
+Change path to CDDA as seen by CDDA extension.
+
+## Edit
+
 ### Find CDDA Tile 
 
 #### Edit > Find CDDA Tile (ctrl+f)
@@ -59,6 +73,8 @@ Copy selected tile to 'Favorites' tileset for easy access.
 
 </details>
 
+## Map
+
 ### Add New CDDA Layer (om_terrain) to map
 
 #### Map > Add new om_terrain to map
@@ -71,17 +87,7 @@ Adds new Group Layer to current map with all cdda layers inside.
 
 Toggles priority of unicode symbols that are difficult to input on a keyboard for map exports.
 
-### Change Project Path
-
-#### File > Change Project Path
-
-Change path to project as seen by CDDA extension (project path is not yet accessible to API)
-
-### Change Path to CDDA
-
-#### File > Change Path to CDDA
-
-Change path to CDDA as seen by CDDA extension.
+## Help
 
 ### Verbose Logging
 
