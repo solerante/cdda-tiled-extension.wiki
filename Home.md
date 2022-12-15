@@ -27,7 +27,7 @@ Export symbols can be toggled between easy to input and therefore edit (for us-E
 
 #### Custom Properties of Tile Sprite
 
-- `id` - `id` is defined under `cdda_id`.
+- `id` - defined as `cdda_id`.
 
 ## Issues
 
