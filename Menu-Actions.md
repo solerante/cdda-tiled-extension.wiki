@@ -1,4 +1,3 @@
-
 ## Menu Actions
 
 ### Import CDDA Tileset
@@ -17,7 +16,12 @@ Import a CDDA map by its path, based on imported tileset. Must have imported til
 
 - Takes a bit of time.
 
-![import_map_gif](https://user-images.githubusercontent.com/30750303/204941807-4ee6b6a9-04de-434b-a59f-5fce4227b24e.gif)
+  <details>
+    <summary>example</summary>
+
+      ![import_map_gif](https://user-images.githubusercontent.com/30750303/204941807-4ee6b6a9-04de-434b-a59f-5fce4227b24e.gif)
+
+</details>
 
 ### Export for CDDA
 
@@ -28,7 +32,12 @@ Export the current map as a json for CDDA.
 - Furniture and Terrain (items, monsters, and other entities not quite)
 - Map must be open in Tiled
 
-![export_results_gif](https://user-images.githubusercontent.com/30750303/204944489-12d2614f-b4ee-4ba4-b2d9-94125654eff7.gif)
+  <details>
+    <summary>example</summary>
+
+    ![export_results_gif](https://user-images.githubusercontent.com/30750303/204944489-12d2614f-b4ee-4ba4-b2d9-94125654eff7.gif)
+
+</details>
 
 ### Find CDDA Tile 
 
@@ -41,10 +50,16 @@ Jump to tile with CDDA id, such as "t_floor".
 #### Edit > Add Sprite to Favorites (ctrl+shift+f)
 
 Copy selected tile to 'Favorites' tileset for easy access.
+- tileset saved with project
 
-![favorites_gif](https://user-images.githubusercontent.com/30750303/204942932-95a60534-a871-48fd-8b77-e38d1ede9c21.gif)
+  <details>
+    <summary>example</summary>
 
-### Add New CDDA Layer (`om_terrain`) to map
+    ![favorites_gif](https://user-images.githubusercontent.com/30750303/204942932-95a60534-a871-48fd-8b77-e38d1ede9c21.gif)
+
+</details>
+
+### Add New CDDA Layer (om_terrain) to map
 
 #### Map > Add new om_terrain to map
 
