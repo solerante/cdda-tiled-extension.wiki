@@ -71,7 +71,6 @@ Adds new Group Layer to current map with all cdda layers inside.
 
 Toggles priority of unicode symbols that are difficult to input on a keyboard for map exports.
 
-
 ### Change Project Path
 
 #### File > Change Project Path
@@ -83,3 +82,9 @@ Change path to project as seen by CDDA extension (project path is not yet access
 #### File > Change Path to CDDA
 
 Change path to CDDA as seen by CDDA extension.
+
+### Verbose Logging
+
+#### Help > Verbose Logging
+
+Outputs a lot more info to console log. Useful if you want to report a bug. Logging can slow some processes.
