@@ -13,7 +13,7 @@ CDDA maps are stored in JSON files. Multiple maps can be defined in each file. E
 Anything defined as a symbol on the map is defined in a Tile Layer.
 Anything defined by `x` and `y` coordinates is defined in an Object Group (a layer for objects)
 
-Export symbols can be toggled between easy to input and therefore edit (for us-English keyboard) symbols and visually representative (questionable) unicode symbols. Symbol assignments in order or priority: Palettes > Symbol Dictionaries > Other Unicode Symbols.
+Export symbols can be toggled between easy to input and therefore edit (for us-English keyboard) symbols and visually representative (questionable) unicode symbols. Symbol assignments in order of priority: Palettes > Symbol Dictionaries > Other Unicode Symbols.
 
 ### CDDA data in Custom Properties
 #### Custom Properties of the Group Layer
