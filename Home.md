@@ -38,4 +38,4 @@ Tiled 1.9.2 does not have path to project available to script, but Tiled 1.9.3 w
 Setting path to project re-initializes the script, which may interrupt the script.
 
 ### Why are some `y` coordinates off?
-In Tiled, tiles anchor top-left while objects without tiles in them anchor top-right. This offset is applied when importing and exporting. Adding objects manually is already offset. Doesn't affect usage unless you are confused about why the numbers don't make sense sometimes.
+In Tiled, tiles anchor top-left while objects without tiles in them anchor bottom-left. This offset is applied when importing and exporting. Adding objects manually is already offset. Doesn't affect usage unless you are confused about why the numbers don't make sense sometimes.
