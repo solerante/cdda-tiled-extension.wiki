@@ -10,8 +10,8 @@
 ## Tiled to CDDA: what goes where?
 CDDA maps are stored in JSON files. Multiple maps can be defined in each file. Each map corresponds to a Group Layer (a layer folder) and the name of the group layer is the name of the `om_terrain`.
 
-Anything defined as a symbol on the map is defined as a Tile Layer.
-Anything defined by `x` and `y` coordinates is defined as an Object Group (a layer for objects)
+Anything defined as a symbol on the map is defined in a Tile Layer.
+Anything defined by `x` and `y` coordinates is defined in an Object Group (a layer for objects)
 
 Export symbols can be toggled between easy to input and therefore edit (for us-English keyboard) symbols and visually representative (questionable) unicode symbols. Symbol assignments in order or priority: Palettes > Symbol Dictionaries > Other Unicode Symbols.
 
