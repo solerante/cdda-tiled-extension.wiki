@@ -1,6 +1,4 @@
 ## Start Here
-
-### How to start
 1. Set the path to the current project
 2. Import a tileset
 3. Import a map or make an empty map
