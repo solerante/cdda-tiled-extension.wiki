@@ -11,7 +11,7 @@
 CDDA maps are stored in JSON files. Multiple maps can be defined in each file. Each map corresponds to a Group Layer (a layer folder) and the name of the group layer is the name of the `om_terrain`.
 
 ### CDDA data in Custom Properties
-#### Custom Properties of the Group Layer.
+#### Custom Properties of the Group Layer
 
 - `fill_ter` -  The 'fill_ter' layer with tiles is just cosmetic and is not exported.
 - `palettes` -  `cdda_palette_0` is pre-made, but additional palettes require additional properties of type string `cdda_palette_1`, `cdda_palette_2`, etc.
