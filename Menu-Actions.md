@@ -89,7 +89,7 @@ Currently only works for circles. Make a circle object and then use the command 
 Makes a new top-level layer with diagonal stripe tiles at 50% opacity around a uniquely named circle. Repeat command after moving the circle to update the guides.
 
 It didn't work, it just jumped to another tileset!
-Yeah... I'm not sure why sometimes it does not recognize the current selection. Working on that so at least it doesn't jump away.
+Yeah... I'm not sure why sometimes it does not recognize the current selection. Working on that so at least it doesn't jump away. Trying again usually works.
 
 ### Toggle Export Symbols
 
